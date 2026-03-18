@@ -1,0 +1,13 @@
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-gap: 10px;
+}
+
+body {
+    background-color: #73CAF9;
+    width: 50%;
+}
+.validationError {
+    color: red;
+}
